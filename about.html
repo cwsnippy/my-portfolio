@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Me</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Step 3(b): Specific background image for About page */
+        body {
+            /* Using a subtle pattern pattern placeholder so text remains readable */
+            background-image: url('https://www.transparenttextures.com/patterns/cubes.png'); 
+            background-color: #e0f7fa; /* Fallback color */
+        }
+        .about-container {
+            background-color: white;
+            padding: 20px;
+            margin: 20px auto;
+            width: 80%;
+            border-radius: 8px;
+            overflow: hidden; /* Clears floats */
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>About Me</h1>
+    </header>
+
+    <nav class="menu">
+        <a href="index.html">Home</a> | 
+        <a href="about.html">About Me</a> | 
+        <a href="contact.html">Contact Me</a>
+    </nav>
+
+    <div class="about-container">
+        <h2>Who am I?</h2>
+        
+        <p>I am an enthusiastic engineering student with a love for problem-solving. When I'm not coding C++ or studying for quizzes, I enjoy exploring digital systems and web design.</p>
+
+        <hr>
+
+       <img src="me.jpg" alt="My Photo" class="float-left my-photo" width="150">
+        
+        <p><strong>My Profile:</strong> This is my official profile picture. As requested, it is floating to the left. I am focused on maintaining a high CGPA while building real-world projects.</p>
+        <br style="clear: both;"> <hr>
+
+        <h3>My Hobbies & Interests</h3>
+        
+        <img src="hobby2.jpg" alt="Coding Hobby" class="float-right hobby-pic" width="150">
+        <p><strong>Coding:</strong> I spend a lot of time on LeetCode and HackerRank improving my DSA skills. The image to the right represents my dedication to coding.</p>
+        <br style="clear: both;">
+
+        <img src="hobby1.jpg" alt="Gaming Hobby" class="float-left hobby-pic" width="150">
+        <p><strong>Gaming:</strong> In my free time, I enjoy strategy games. It helps me relax and think critically. This image is floating to the left.</p>
+        <br style="clear: both;">
+    </div>
+
+    <footer>
+        <p>&copy; 2026 My Portfolio.</p>
+    </footer>
+
+</body>
+</html>

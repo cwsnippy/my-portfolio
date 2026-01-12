@@ -1,0 +1,105 @@
+/* General Body Styles */
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4; /* Light gray background */
+    color: #333;
+}
+
+/* Header Styling */
+header {
+    background-color: #35424a;
+    color: #ffffff;
+    padding: 20px;
+    text-align: center;
+    border-bottom: 3px solid #e8491d;
+}
+
+/* Navigation Menu */
+.menu {
+    background-color: #333;
+    color: #fff;
+    padding: 10px;
+    text-align: center;
+}
+
+.menu a {
+    color: #fff;
+    text-decoration: none;
+    padding: 0 15px;
+    font-weight: bold;
+}
+
+.menu a:hover {
+    color: #e8491d;
+    text-decoration: underline;
+}
+
+/* Layout Container */
+.container {
+    width: 90%;
+    margin: auto;
+    overflow: hidden;
+    padding: 20px 0;
+}
+
+/* Main Content Area */
+main {
+    float: left;
+    width: 70%;
+    background: #fff;
+    padding: 20px;
+    box-sizing: border-box;
+    min-height: 300px;
+}
+
+/* Sidebar (Aside) */
+aside {
+    float: right;
+    width: 28%;
+    background: #35424a;
+    color: #ffffff;
+    padding: 10px;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+aside span {
+    font-weight: bold;
+    color: #e8491d;
+}
+
+/* Footer */
+footer {
+    background-color: #35424a;
+    color: #ffffff;
+    text-align: center;
+    padding: 10px;
+    margin-top: 20px;
+    clear: both; /* Ensures footer stays at bottom */
+}
+
+/* Step 3 CSS Selectors for Images */
+.float-left {
+    float: left;
+    margin: 0 15px 15px 0;
+    border: 3px solid #ccc;
+}
+
+.float-right {
+    float: right;
+    margin: 0 0 15px 15px;
+    border: 3px solid #ccc;
+}
+
+/* Contact List Styling */
+.contact-list {
+    list-style-type: square;
+    padding-left: 20px;
+}
+
+.contact-list li {
+    margin-bottom: 10px;
+}
